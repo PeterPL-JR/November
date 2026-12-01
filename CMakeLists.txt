@@ -7,7 +7,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 file(GLOB_RECURSE SOURCES
         main.cpp
         compiler/*.cpp
-        compiler/token/*.cpp
+        library/*.cpp
 )
 
 add_executable(November ${SOURCES})
